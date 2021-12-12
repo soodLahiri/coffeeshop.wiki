@@ -4,6 +4,20 @@ The highlights of the Javascript Coffee Shop
 * We have the browser who does not need to login
 * We have admin accounts who manage products
 * We have customer accounts who receive coupons
+### Customer account
+The point of having coupons can only be understood if a customer logged in. I created a user login for customer. To make sure we could manage 2 separate sessions for admin and customer I setup a separate $_SESSION for customer with customer_id field and login_type. Once the session is set I use the header() function to redirect to the customer page automatically. 
+```
+        if (password_verify($pword, $cust_pass)) {
+            // allow them in
+            echo "You guessed it! Password matched.";
+            session_start();
+            $_SESSION['customer_id'] = $cust_id;
+            $_SESSION['login_type'] = "Customer";
+            echo "<p>set the sessions variables.</p>";
+            header("Location:customerpage.php");
+```
+The header functionality is actually a little tricky because it has some rules that it needs to used before any html is written to a page. I'm not sure about the details but it is on my list of things to learn more about. 
+![customer page after login](https://github.com/soodLahiri/coffeeshop/blob/main/customerPage.png)
 
 ## Coupon feature
 Our admin can create coupons that will take a certain percentage off from their final cart. Unfortunately I was not able to work on the cart functionality. The idea behind the coupon is that the admin can view a list of customers and coupons in 2 separate drop downs and choose which coupon should be applied to which customer. 
