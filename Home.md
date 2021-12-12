@@ -1,11 +1,12 @@
 Now that the project has basically come to an end, I can say that I had underestimated the complexity of this project. I have uploaded the code that I have written because I want to work out what the most complex parts of this project was. 
 The highlights of the Javascript Coffee Shop
 ## Multiple login types
-* We have the browser who does not need to login
-* We have admin accounts who manage products
-* We have customer accounts who receive coupons
+1. The non-logged in user
+2. Admin accounts who have full backend access
+3. Customer accounts who have access to coupons
 ### Customer account
-The point of having coupons can only be understood if a customer logged in. I created a user login for customer. To make sure we could manage 2 separate sessions for admin and customer I setup a separate $_SESSION for customer with customer_id field and login_type. Once the session is set I use the header() function to redirect to the customer page automatically. 
+The point of having coupons can only be understood if a customer logged in. I created a user login for customer. When a new customer is registered we send them an email. I was trying to figure out how to trigger a program to automatically check on new customers and assign a coupon to them. I will not be able to complete that functionality on time. 
+To make sure we could manage 2 separate sessions for admin and customer I setup a separate $_SESSION for customer with customer_id field and login_type. Once the session is set I use the header() function to redirect to the customer page automatically. 
 ```
         if (password_verify($pword, $cust_pass)) {
             // allow them in
@@ -35,3 +36,10 @@ I want to spend more time working on these databases to understand how to make t
         AND CUSTOMER.customer_id = COUPON_CUSTOMER.customer_id
         ORDER BY full_name ASC;";
 ```
+
+## Final thoughts
+This has been a great experience for many reasons. Working in a group has been good because I was able to focus on the PHP and Database part of the functionality. It was a challenge to keep everyone organized and the project moving forward consistently. 
+
+I have a lot to learn and I wish there was a PHP part 2 class where we could improve with more complex projects. While working on this project we ran into an early hurdle of how can we implement an add to cart functionality. 
+
+This was my first programming class and it's given me enough of the tools to start exploring resources. I'm going to keep focused on PHP for now but I'm interested in learning more about Javascript. That will make my applications much more useful. 
