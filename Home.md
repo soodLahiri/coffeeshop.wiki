@@ -6,4 +6,5 @@ The highlights of the Javascript Coffee Shop
 * We have customer accounts who receive coupons
 
 ## Coupon feature
-Our admin can create coupons that will take a certain percentage off from their final cart. Unfortunately I was not able to work on the cart fuctionality. The idea behind the coupon is that the admin
+Our admin can create coupons that will take a certain percentage off from their final cart. Unfortunately I was not able to work on the cart functionality. The idea behind the coupon is that the admin can view a list of customers and coupons in 2 separate drop downs and choose which coupon should be applied to which customer. 
+![View of customers and coupon](https://github.com/soodLahiri/coffeeshop/blob/main/AddCoupon.png?raw=true)
