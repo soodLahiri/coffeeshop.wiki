@@ -7,4 +7,5 @@ The highlights of the Javascript Coffee Shop
 
 ## Coupon feature
 Our admin can create coupons that will take a certain percentage off from their final cart. Unfortunately I was not able to work on the cart functionality. The idea behind the coupon is that the admin can view a list of customers and coupons in 2 separate drop downs and choose which coupon should be applied to which customer. 
+Once a coupon is assigned to a customer we first check if the customer already has this coupon in their account. If so, the assignment will not go through. 
 ![View of customers and coupon](https://github.com/soodLahiri/coffeeshop/blob/main/AddCoupon.png?raw=true)
