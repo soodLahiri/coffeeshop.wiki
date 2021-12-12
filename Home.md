@@ -1,0 +1,9 @@
+Now that the project has basically come to an end, I can say that I had underestimated the complexity of this project. I have uploaded the code that I have written because I want to work out what the most complex parts of this project was. 
+The highlights of the Javascript Coffee Shop
+## Multiple login types
+* We have the browser who does not need to login
+* We have admin accounts who manage products
+* We have customer accounts who receive coupons
+
+## Coupon feature
+Our admin can create coupons that will take a certain percentage off from their final cart. Unfortunately I was not able to work on the cart fuctionality. The idea behind the coupon is that the admin
